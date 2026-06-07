@@ -4,6 +4,10 @@
 
 **Due Date**: 21.04.2025, 23:59:59 (CEST)
 
+## Repository Status
+
+This repository is a work-in-progress learning project for a Programming II assignment. The current codebase contains the initial package structure, a basic `RentalCompany` model, and smoke tests. Most classes from the UML diagram still need to be implemented before this should be treated as a complete portfolio project.
+
 You are hired by a rental company to develop a system that manages rental properties. The company manages properties such as houses, apartments, shops, and land on behalf of property owners. The system should: 
 
 - Keep track of rental properties, their attributes (address, size, price, facilities, history, etc.), and their occupancy status (occupied or vacant). 

@@ -1,10 +1,19 @@
 
 
 from src.model.rentalcompany import RentalCompany
+from src.model.property import Property
 
-def test_rental_company():
+
+def test_rental_company_stores_name():
     company = RentalCompany("Test Company")
     assert company.name == "Test Company"
     assert isinstance(company, RentalCompany)
 
-    assert False, "This was just an example. Add more tests here"
+
+def test_rental_company_adds_property():
+    company = RentalCompany("Test Company")
+    property = Property()
+
+    company.add_property(property)
+
+    assert company.properties_list == [property]
